@@ -3,7 +3,7 @@ import type { VercelRequest, VercelResponse } from '@vercel/node';
 // Email provider: Resend (recommended)
 // Env:
 // - RESEND_API_KEY
-// - CONTACT_TO (default: estrategia@bim.agency)
+// - CONTACT_TO (default: contacto@black-intelligence.com.mx)
 // - CONTACT_FROM (default: 'BIM <onboarding@resend.dev>')
 
 type Payload = {
@@ -36,7 +36,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return res.status(500).json({ ok: false, error: 'Server not configured (RESEND_API_KEY missing)' });
   }
 
-  const to = process.env.CONTACT_TO || 'estrategia@bim.agency';
+  const to = process.env.CONTACT_TO || 'contacto@black-intelligence.com.mx';
   const from = process.env.CONTACT_FROM || 'BIM <onboarding@resend.dev>';
 
   const subject = `Nueva solicitud BIM — ${name}`;

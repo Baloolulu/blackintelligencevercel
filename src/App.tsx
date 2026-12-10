@@ -130,8 +130,8 @@ export default function App() {
     );
     const [error, setError] = useState<string | null>(null);
 
-    const whatsappNumber = "+525512345678";
-    const whatsappUrl = `https://wa.me/525512345678?text=${encodeURIComponent(
+    const whatsappNumber = "+52 55 7405 3103";
+    const whatsappUrl = `https://wa.me/525574053103?text=${encodeURIComponent(
       "Hola, quiero agendar una sesión confidencial de diagnóstico (BIM)."
     )}`;
 
@@ -200,9 +200,9 @@ export default function App() {
                       "text-2xl font-medium hover:text-yellow-500 transition-colors",
                       textMain
                     )}
-                    href="mailto:estrategia@bim.agency"
+                    href="mailto:contacto@black-intelligence.com.mx"
                   >
-                    estrategia@bim.agency
+                    contacto@black-intelligence.com.mx
                   </a>
                 </div>
                 <div>
@@ -672,10 +672,10 @@ export default function App() {
             <div>
               <h4 className="text-xl font-bold mb-4 text-yellow-500">Contacto</h4>
               <p className={cn(textMuted, "hover:text-yellow-500 cursor-pointer transition-colors mb-2 font-bold")}>
-                estrategia@bim.agency
+                contacto@black-intelligence.com.mx
               </p>
               <p className={cn(textMuted, "hover:text-yellow-500 cursor-pointer transition-colors font-bold")}>
-                +52 55 1234 5678
+                +52 55 7405 3103
               </p>
             </div>
             <div className="text-right md:text-left">
